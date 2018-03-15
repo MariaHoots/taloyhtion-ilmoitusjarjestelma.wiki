@@ -41,6 +41,7 @@ status            int                0 = lukematon
                                      5 = keskeytynyt
 ```
 ## tij_huoltoyhtiot
+```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
 nimi              Text
@@ -48,12 +49,9 @@ osoite            Text
 postinumero       Text
 postitoimipaikka  Text
 ytunnus           Text
-
-
-
-
-
+```
 ## tij_taloyhtiot
+```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
 id_huoltoyhtiot   FK INT             huoltoyhtiöID
@@ -62,25 +60,23 @@ laskutusosoite    Text
 postinumero       Text
 postitoimipaikka  Text
 ytunnus           Text
-
-
-
-
+```
 ## tij_talot
+```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
 id_taloyhtio      FK INT NOT NULL    taloyhtioID
 osoite            Text
 postinumero       Text
-
-
-
+```
 ## tij_flats
+```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
 id_talot          FK INT NOT NULL    taloID
 asunnon_numero    Text
 rappu             Text
+```
 
 
 
