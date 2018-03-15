@@ -1,1 +1,87 @@
 # Taulut
+
+## tij_users
+```
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+id_flat           FK INT             Linkittää userin asuntoon
+email             Text NOT NULL      (= username =login)
+password          Text NOT NULL      Totaalisesti encryptattu
+first_name        Text
+last_name         Text
+phone             Text
+role              Int NOT NULL       1 = admin (isännöitsijä)
+                                     2 = huoltomies
+                                     3 = asukas
+last_login        date
+billing_address   Text
+zip               Text
+city              Text
+```
+## tij_notifications
+```
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+id_user           FK INT NOT NULL    tij_users key (ilmoittajan id)
+id_taloyhtiot     FK INT NOT NULL    tij_taloyhtiot key
+id_kuitattu       FK INT             Kuka kuittas
+luettu_id         text?              Kuka lukenut, tarviiko?
+lahetetty         date
+luettu            date
+message           text
+otsikko           text
+ilmoitustyyppi    INT NOT NULL       Dropdownista 
+kuvaus            Text               teksti
+kuitattu          date
+kuitattu_viesti   text               Kuittaajan huomautus?
+status            int                0 = lukematon
+                                     1 = luettu
+                                     2 = aloitettu
+                                     3 = valmis
+                                     5 = keskeytynyt
+```
+## tij_huoltoyhtiot
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+nimi              Text
+osoite            Text
+postinumero       Text
+postitoimipaikka  Text
+ytunnus           Text
+
+
+
+
+
+## tij_taloyhtiot
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+id_huoltoyhtiot   FK INT             huoltoyhtiöID
+nimi              Text
+laskutusosoite    Text
+postinumero       Text
+postitoimipaikka  Text
+ytunnus           Text
+
+
+
+
+## tij_talot
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+id_taloyhtio      FK INT NOT NULL    taloyhtioID
+osoite            Text
+postinumero       Text
+
+
+
+## tij_flats
+Nimi              Options            Kommentti
+id                PK INT NOT NULL
+id_talot          FK INT NOT NULL    taloID
+asunnon_numero    Text
+rappu             Text
+
+
+
+
