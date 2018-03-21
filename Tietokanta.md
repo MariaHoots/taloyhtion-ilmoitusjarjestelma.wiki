@@ -61,13 +61,13 @@ postinumero       Text
 postitoimipaikka  Text
 ytunnus           Text
 ```
-## tij_talot
+## tij_houses
 ```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
-id_taloyhtio      FK INT NOT NULL    taloyhtioID
-osoite            Text
-postinumero       Text
+id_housing_comp   FK INT NOT NULL    taloyhtioID
+address           Text
+zip               Text
 ```
 ## tij_flats
 ```
