@@ -40,15 +40,15 @@ status            int                0 = lukematon
                                      3 = valmis
                                      5 = keskeytynyt
 ```
-## tij_huoltoyhtiot
+## tij_housing_comp
 ```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
-nimi              Text
-osoite            Text
-postinumero       Text
-postitoimipaikka  Text
-ytunnus           Text
+name              Text
+address           Text
+zip               Text
+city              Text
+business_id       Text
 ```
 ## tij_taloyhtiot
 ```
@@ -73,9 +73,9 @@ zip               Text
 ```
 Nimi              Options            Kommentti
 id                PK INT NOT NULL
-id_talot          FK INT NOT NULL    taloID
-asunnon_numero    Text
-rappu             Text
+id_houses         FK INT NOT NULL    taloID
+flat_number       Text
+stairway          Text
 ```
 
 
