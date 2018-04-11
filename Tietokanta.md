@@ -34,11 +34,12 @@ ilmoitustyyppi    INT NOT NULL       Dropdownista
 kuvaus            Text               teksti
 kuitattu          date
 kuitattu_viesti   text               Kuittaajan huomautus?
-status            int                0 = lukematon
-                                     1 = luettu
-                                     2 = aloitettu
-                                     3 = valmis
-                                     5 = keskeytynyt
+status            int                0 = poistettu
+                                     1 = lukematon
+                                     2 = luettu
+                                     3 = aloitettu
+                                     4 = keskeytynyt
+                                     5 = valmis
 ```
 ## tij_housing_comp
 ```
