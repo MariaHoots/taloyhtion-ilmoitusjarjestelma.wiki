@@ -30,7 +30,19 @@ lahetetty         date
 luettu            date
 message           text
 otsikko           text
-ilmoitustyyppi    INT NOT NULL       Dropdownista 
+ilmoitustyyppi    INT NOT NULL       Hardcoded in Helper.js 
+
+    1 Vikailmoitus (H)
+    2 Avaimet (H)
+    3 Autopaikat (H)
+    4 Saunavuorot (H)
+    5 Lähtöilmoitus (I)
+    6 Vastikeasiat (I)
+    7 Häiriöilmoitus (I)
+    8 Reklamaatio (I)
+    9 Muu palaute (I)
+    10 Yhteydenotto (I) (H)  
+
 kuvaus            Text               teksti
 kuitattu          date
 kuitattu_viesti   text               Kuittaajan huomautus?
